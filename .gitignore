@@ -1,0 +1,11 @@
+# Ignoruj wirtualne środowisko
+.venv/
+venv/
+ENV/
+
+# Ignoruj pliki PyCharma
+.idea/
+
+# Ignoruj pliki tymczasowe Pythona
+__pycache__/
+*.pyc
